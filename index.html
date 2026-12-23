@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b63">
+  <title>U.V.digital service</title>
+  <style>
+    :root { --blue:#173b63; --blue2:#24588a; --bg:#f4f7fb; --ink:#172334; --muted:#64748b; --line:#dce5ef; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    header { background:var(--blue); color:white; padding:18px 16px 42px; }
+    .wrap { width:min(960px, calc(100% - 28px)); margin:auto; }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+    .brand { font-weight:800; font-size:1.12rem; letter-spacing:.2px; }
+    .brand-block { display:flex; flex-direction:column; line-height:1.3; }
+    .brand-phone { color:#e2eaf4; font-size:.9rem; font-weight:600; margin-top:3px; }
+    nav a { color:white; text-decoration:none; font-size:.92rem; margin-left:14px; }
+    .hero { padding:40px 0 4px; max-width:680px; }
+    .hero h1 { font-size:clamp(2rem,6vw,3.1rem); line-height:1.15; margin:0 0 14px; }
+    .hero p { color:#e2eaf4; font-size:1.05rem; margin:0 0 22px; }
+    .btn { display:inline-block; border:0; border-radius:9px; padding:11px 16px; font-weight:700; text-decoration:none; cursor:pointer; background:var(--blue2); color:white; }
+    .btn.light { background:white; color:var(--blue); }
+    main { padding:28px 0 48px; }
+    section { margin:0 0 34px; }
+    h2 { font-size:1.45rem; margin:0 0 6px; color:var(--blue); }
+    .sub { color:var(--muted); margin:0 0 18px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; }
+    .card { background:white; border:1px solid var(--line); border-radius:13px; padding:18px; }
+    .card .symbol { font-size:1.5rem; }
+    .card h3 { margin:7px 0 4px; font-size:1.05rem; }
+    .card p { color:var(--muted); margin:0; font-size:.93rem; }
+    .notice { background:#fff8e8; border:1px solid #f1dfb4; border-radius:12px; padding:14px 16px; color:#624b18; font-size:.92rem; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    label { display:block; font-weight:650; margin:12px 0 5px; }
+    input, select, textarea { width:100%; padding:11px 12px; border:1px solid #cbd5e1; border-radius:8px; font:inherit; background:white; }
+    textarea { min-height:90px; resize:vertical; }
+    form button { margin-top:14px; width:100%; }
+    footer { background:#102a46; color:#d8e3ef; padding:20px 0; font-size:.9rem; }
+    @media(max-width:650px) { .contact-grid { grid-template-columns:1fr; } nav a { margin-left:8px; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand-block"><div class="brand">U.V.digital service</div><a class="brand-phone" href="https://wa.me/918112754600">मोबाइल: 8112754600</a></div>
+      <div><a href="#services">सेवाएँ</a><a href="#request">अनुरोध</a><a href="#contact">संपर्क</a></div>
+    </nav>
+    <div class="hero">
+      <h1>आपके ऑनलाइन काम में आसान मदद</h1>
+      <p>ऑनलाइन आवेदन, फोटो-सिग्नेचर रिसाइज़, PDF और अन्य डिजिटल कामों के लिए सहायता।</p>
+      <a class="btn light" href="#services">सेवाएँ देखें</a>
+      <a class="btn" href="#request">अनुरोध भेजें</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="services">
+    <h2>हमारी सेवाएँ</h2>
+    <p class="sub">काम और शुल्क पहले बातचीत में तय किए जाएँगे।</p>
+    <div class="grid">
+      <article class="card"><div class="symbol">📝</div><h3>ऑनलाइन फॉर्म सहायता</h3><p>सरकारी भर्ती और अन्य आवेदन भरने में सहायता।</p></article>
+      <article class="card"><div class="symbol">🖼️</div><h3>फोटो व सिग्नेचर</h3><p>निर्धारित KB और dimensions के अनुसार resize/crop।</p></article>
+      <article class="card"><div class="symbol">📄</div><h3>PDF सेवाएँ</h3><p>PDF बनाना, जोड़ना, अलग करना और compress करना।</p></article>
+      <article class="card"><div class="symbol">🎓</div><h3>एडमिट कार्ड व रिजल्ट</h3><p>आधिकारिक वेबसाइट से जानकारी ढूँढने में मदद।</p></article>
+      <article class="card"><div class="symbol">📃</div><h3>रिज्यूमे</h3><p>साफ-सुथरा basic resume तैयार करने में सहायता।</p></article>
+      <article class="card"><div class="symbol">🌐</div><h3>ऑनलाइन रजिस्ट्रेशन</h3><p>वेबसाइट पर registration और form submission सहायता।</p></article>
+    </div>
+  </section>
+
+  <section class="notice">
+    <strong>जरूरी सूचना:</strong> U.V.digital service एक स्वतंत्र सहायता सेवा है। यह किसी सरकारी विभाग या भर्ती बोर्ड की आधिकारिक वेबसाइट नहीं है। आवेदन की पात्रता, अंतिम सबमिशन और भुगतान की पुष्टि संबंधित आधिकारिक पोर्टल पर ही जाँचें। OTP, पासवर्ड या बैंक PIN किसी के साथ साझा न करें।
+  </section>
+
+  <section id="request">
+    <h2>ऑनलाइन अनुरोध भेजें</h2>
+    <p class="sub">नीचे जानकारी भरकर WhatsApp पर अनुरोध भेज सकते हैं।</p>
+    <div class="contact-grid">
+      <div class="card">
+        <form id="requestForm">
+          <label for="customer">आपका नाम</label>
+          <input id="customer" required maxlength="60" placeholder="अपना नाम लिखें">
+          <label for="service">कौन-सी सेवा चाहिए?</label>
+          <select id="service" required>
+            <option value="">सेवा चुनें</option>
+            <option>ऑनलाइन फॉर्म सहायता</option><option>फोटो / सिग्नेचर रिसाइज़</option>
+            <option>PDF बनाना / Compress करना</option><option>एडमिट कार्ड / रिजल्ट सहायता</option>
+            <option>रिज्यूमे बनाना</option><option>अन्य</option>
+          </select>
+          <label for="details">काम का संक्षिप्त विवरण</label>
+          <textarea id="details" maxlength="500" placeholder="किस फॉर्म या काम में मदद चाहिए?"></textarea>
+          <button class="btn" type="submit">WhatsApp पर अनुरोध भेजें</button>
+        </form>
+      </div>
+      <div class="card" id="contact">
+        <h3>सीधे संपर्क करें</h3>
+        <p>WhatsApp और वेबसाइट अनुरोध—दोनों विकल्प उपलब्ध रखे गए हैं।</p>
+        <p><strong>WhatsApp / मोबाइल:</strong> <a href="https://wa.me/918112754600">8112754600</a></p>
+        <p><strong>कार्य समय:</strong> पहले से संपर्क करके समय तय करें।</p>
+        <p><strong>सेवा क्षेत्र:</strong> ऑनलाइन सहायता।</p>
+        <a class="btn" href="#request">अनुरोध फॉर्म खोलें</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> U.V.digital service · स्वतंत्र डिजिटल सहायता सेवा</div></footer>
+<script>
+  // अपना WhatsApp नंबर country code सहित डालें, + या spaces के बिना.
+  // उदाहरण: भारत के नंबर के लिए 91XXXXXXXXXX
+  const WHATSAPP_NUMBER = "918112754600";
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("requestForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    if (WHATSAPP_NUMBER.includes("X")) {
+      alert("पहले वेबसाइट के कोड में अपना WhatsApp नंबर सेट करें।");
+      return;
+    }
+    const name = document.getElementById("customer").value.trim();
+    const service = document.getElementById("service").value;
+    const details = document.getElementById("details").value.trim();
+    const message = `नमस्ते, मुझे U.V.digital service से मदद चाहिए।%0Aनाम: ${name}%0Aसेवा: ${service}%0Aविवरण: ${details || "नहीं दिया गया"}`;
+    window.location.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+  });
+</script>
+</body>
+</html>
